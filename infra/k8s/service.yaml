@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: innovative-parvati-8757600800-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: innovative-parvati-8757600800
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
